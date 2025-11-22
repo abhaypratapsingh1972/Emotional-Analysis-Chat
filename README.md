@@ -117,9 +117,9 @@ Embedding Layer → LSTM Layer → Dropout → Dense Layer (Softmax)
 
 ### -> Author
 
-**Sparsh Rastogi**
+**Sparsh Rastogi And Abhay Pratap Singh**
 AI Branch, IIT Patna
-Adobe Product Intern | Research Consultant (WorldQuant)
+
 
 ---
 
